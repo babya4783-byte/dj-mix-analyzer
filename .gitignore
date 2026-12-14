@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+build/
+dist/
+demo-output/
+Mix_Analysis_Results/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aiff
+*.nml
+*.DAT
+*.db
+.env
+config.local.json
